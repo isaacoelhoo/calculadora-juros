@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>Calculadora de Juros</title>
+</head>
+
+<body>
+
+
+    <form>
+
+        <h1>Calculadora de Juros</h1>
+
+        <label for="capital">Capital</label>
+        <input type="number" id="capital">
+
+        <label for="taxa">Taxa (%)</label>
+        <input type="number" id="taxa">
+
+        <label for="tempo">Tempo</label>
+        <input type="number" id="tempo">
+
+        <label for="tipo">Tipo</label>
+
+        <select id="tipo">
+            <option value="simples">Simples</option>
+            <option value="composto">Composto</option>
+        </select>
+
+        <div class="botoes">
+
+            <button type="button" onclick="calcular()">
+                Calcular
+            </button>
+
+            <button type="button" onclick="limpar()">
+                Limpar
+            </button>
+
+            <button type="button" onclick="window.location.href='explicacao.html'">
+                Ver explicação
+            </button>
+
+        </div>
+
+        <div id="resultado">
+            O resultado será exibido aqui
+        </div>
+
+    </form>
+
+    <script src="calculadora.js"></script>
+
+</body>
+
+</html>
